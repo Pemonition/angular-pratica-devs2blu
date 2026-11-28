@@ -3,6 +3,7 @@ import { CurrencyPipe } from '@angular/common';
 import { FormSimples } from './formularios/form-simples/form-simples';
 import { FormComNgform } from './formularios/form-com-ngform/form-com-ngform';
 import { FormComSignal } from './formularios/form-com-signal/form-com-signal';
+import { PaginaExercicios } from './paginas/pagina-exercicios/pagina-exercicios';
 
 interface Planta {
   id: number;
@@ -17,7 +18,7 @@ interface Planta {
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CurrencyPipe, FormSimples, FormComNgform, FormComSignal],
+  imports: [CurrencyPipe, FormSimples, FormComNgform, FormComSignal, PaginaExercicios],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
